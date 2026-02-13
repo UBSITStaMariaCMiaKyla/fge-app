@@ -1,0 +1,56 @@
+<section id="home" class="home">
+  <header class="hero">
+    <h1 class="title">{{ appTitle }}</h1>
+    <p class="subtitle">{{ description }}</p>
+
+    <div class="badges">
+      <span class="badge">Course: APPDEV1</span>
+      <span class="badge">Angular SPA</span>
+      <span class="badge">TypeScript</span>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Welcome</h3>
+      <p class="lead">{{ welcomeMessage }}</p>
+      <p class="muted">
+        This Home component serves as the landing page and demonstrates how TypeScript values are
+        displayed using Angular text interpolation.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Primitive TypeScript Variables</h3>
+
+      <div class="row">
+        <span class="label">Title (string)</span>
+        <span class="value">{{ appTitle }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Version (number)</span>
+        <span class="value">{{ version }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Active (boolean)</span>
+        <span class="value">{{ isActive }}</span>
+      </div>
+
+      <p class="note">
+        Rendered using interpolation: <strong>{{ '{{' }} variable {{ '}}' }}</strong>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>What This App Includes</h3>
+      <ul class="list">
+        <li>Reusable components: Navbar, Home, User Profile, Registration</li>
+        <li>TypeScript primitives and a custom user object type</li>
+        <li>Dynamic UI rendering using interpolation ({{ '{{' }} {{ '}}' }})</li>
+        <li>A multi-input registration form with a submit button</li>
+      </ul>
+    </div>
+  </div>
+</section>

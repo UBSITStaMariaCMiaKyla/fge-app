@@ -1,0 +1,88 @@
+<section class="wrap">
+
+    <div class="card">
+      <h1>Payment Information</h1>
+      <p class="sub">
+        This is a demo payment form interface showing multiple input types.
+        It is for display purposes only.
+      </p>
+  
+      <form (submit)="submitFakePayment(); $event.preventDefault()">
+  
+        <div class="grid">
+  
+          <div class="field">
+            <label>First Name (text)</label>
+            <input type="text" placeholder="Enter first name">
+          </div>
+  
+          <div class="field">
+            <label>Last Name (text)</label>
+            <input type="text" placeholder="Enter last name">
+          </div>
+  
+          <div class="field">
+            <label>Email (email)</label>
+            <input type="email" placeholder="example@email.com">
+          </div>
+  
+          <div class="field">
+            <label>Card Number (text)</label>
+            <input type="text" placeholder="XXXX XXXX XXXX XXXX">
+          </div>
+  
+          <div class="field">
+            <label>Expiry Date (date)</label>
+            <input type="date">
+          </div>
+  
+          <div class="field">
+            <label>CVV (number)</label>
+            <input type="number" placeholder="123">
+          </div>
+  
+          <div class="field">
+            <label>Amount (number)</label>
+            <input type="number" placeholder="Enter amount">
+          </div>
+  
+          <div class="field">
+            <label>Payment Method (select)</label>
+            <select>
+              <option *ngFor="let method of paymentMethods">
+                {{ method }}
+              </option>
+            </select>
+          </div>
+  
+          <div class="field wide">
+            <label>Account Type (radio)</label>
+            <div class="inline">
+              <label>
+                <input type="radio" name="accountType" checked>
+                Personal
+              </label>
+              <label>
+                <input type="radio" name="accountType">
+                Business
+              </label>
+            </div>
+          </div>
+  
+          <div class="field wide">
+            <label class="check">
+              <input type="checkbox">
+              I confirm that the payment details are correct.
+            </label>
+          </div>
+  
+        </div>
+  
+        <button type="submit" class="btn">Submit Payment</button>
+  
+      </form>
+  
+    </div>
+  
+  </section>
+  

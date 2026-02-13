@@ -1,0 +1,117 @@
+.home {
+    padding: 28px 18px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  
+  .hero {
+    border: 2px solid #222;
+    border-radius: 14px;
+    padding: 22px 24px;
+    background: #ffffff;
+  }
+  
+  .title {
+    margin: 0 0 8px 0;
+    font-size: 40px;
+    letter-spacing: 0.2px;
+  }
+  
+  .subtitle {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+  
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+ .badge {
+  border: none;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  background: #e3e7ff;
+  color: #000000;
+  font-weight: 600;
+}
+
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  
+  .card {
+    border: 2px solid #222;
+    border-radius: 14px;
+    padding: 18px 20px;
+    background: #ffffff;
+  }
+  
+  .card h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+  }
+  
+  .lead {
+    margin: 0 0 10px 0;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+  
+  .muted {
+    margin: 0;
+    line-height: 1.6;
+    opacity: 0.9;
+  }
+  
+  .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background: #fafafa;
+  }
+  
+  .label {
+    font-weight: 600;
+    opacity: 0.9;
+  }
+  
+  .value {
+    font-weight: 700;
+  }
+  
+  .note {
+    margin: 10px 0 0 0;
+    font-size: 13px;
+    opacity: 0.9;
+  }
+  
+  .list {
+    margin: 0;
+    padding-left: 18px;
+    line-height: 1.7;
+  }
+  
+  @media (min-width: 900px) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  
+    .grid .card:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+  

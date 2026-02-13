@@ -1,0 +1,86 @@
+.wrap {
+    padding: 30px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .card {
+    border: 2px solid #222;
+    border-radius: 16px;
+    padding: 25px;
+    background: #ffffff;
+  }
+  
+  h1 {
+    margin-bottom: 6px;
+  }
+  
+  .sub {
+    margin-bottom: 20px;
+    opacity: 0.85;
+    line-height: 1.5;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  label {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  input,
+  select {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: #fafafa;
+    font-size: 14px;
+  }
+  
+  .inline {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .btn {
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #4a56a6;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  .btn:hover {
+    opacity: 0.9;
+  }
+  
+  .wide {
+    grid-column: 1 / -1;
+  }
+  
+  @media (min-width: 900px) {
+    .grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  

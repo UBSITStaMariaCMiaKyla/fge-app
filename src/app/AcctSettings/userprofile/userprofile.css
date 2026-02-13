@@ -1,0 +1,23 @@
+.card{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 24px 28px;
+    border: 2px solid #222;
+    border-radius: 12px;
+    background: #fff;
+    box-sizing: border-box;
+  }
+  
+  .card h1{
+    margin: 0 0 12px 0;
+  }
+  
+  .card h3{
+    margin: 18px 0 10px 0;
+  }
+  
+  .card p{
+    margin: 8px 0;
+    line-height: 1.5;
+  }
+  
